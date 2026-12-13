@@ -7,6 +7,22 @@ Every agent, tool, plugin, MCP server, setting, provider, session, schedule and
 template is driven through the same `AgentManager` / `PluginManager` /
 `MCPManager` objects — so all entry points stay in sync automatically.
 
+
+---
+## Installation
+
+```bash
+git clone https://github.com/aycodewith-tech/tmexpro.git
+cd tmexpro
+
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt   # or: pip install requests
+
+# Optional extras
+pip install aiohttp beautifulsoup4 playwright
+playwright install chromium
+```
 ---
 
 ## Start here — `python3 web.py`
