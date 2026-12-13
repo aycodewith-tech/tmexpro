@@ -12,8 +12,7 @@ template is driven through the same `AgentManager` / `PluginManager` /
 ## Start here — `python3 web.py`
 
 `web.py` is the main app. It runs the full SMEX engine in-process and opens it in
-a **Chrome app window** styled after chat.deepseek.com — a session sidebar, a
-centred composer, streamed replies, and side panels for every engine feature.
+a **Chrome app window**
 
 ```sh
 python3 web.py
