@@ -1,4 +1,4 @@
-# SMEX
+# TMEXpro
 
 An AI automation suite with four front-ends over one shared engine: a **browser
 app** (recommended), a desktop GUI, a terminal-styled GUI, and a pure CLI.
