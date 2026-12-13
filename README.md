@@ -25,7 +25,11 @@ playwright install chromium
 ```
 ---
 
-## Start here — `python3 web.py`
+## Start here 
+ `python3 web.py` : for Windows, MAC, Linux
+ `python3 termux.py` : for android or Termux users
+ `python3 terminal.py` : for Windows, MAC, Linux, android or Termux users
+ 
 
 `web.py` is the main app. It runs the full SMEX engine in-process and opens it in
 a **Chrome app window**
